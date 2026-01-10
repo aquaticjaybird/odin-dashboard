@@ -23,7 +23,7 @@ ol, ul {
 
 body {
   display: grid;
-  grid-template-columns: minmax(auto, 16rem) 1fr;
+  grid-template-columns: minmax(auto, 18rem) 1fr;
   grid-template-rows: minmax(auto, 14rem) 1fr;
   height: 100vh;
 }
