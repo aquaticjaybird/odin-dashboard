@@ -49,3 +49,56 @@ main {
   grid-row: 1 / 3;
   grid-column: 1;
 }
+
+[class*="icon"] {
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.icon-dashboard {
+  background-image: url(./icons/view-dashboard.svg);
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+nav [class*="icon"] {
+  width: 1.33rem;
+  height: 1.33rem;
+}
+
+.icon-home {
+  background-image: url(./icons/home.svg);
+}
+
+.icon-profile {
+  background-image: url(./icons/card-account-details.svg);
+}
+
+.icon-messages {
+  background-image: url(./icons/message.svg);
+}
+
+.icon-history {
+  background-image: url(./icons/history.svg);
+}
+
+.icon-tasks {
+  background-image: url(./icons/note-multiple.svg);
+}
+
+.icon-communities {
+  background-image: url(./icons/account-group.svg);
+}
+
+.icon-settings {
+  background-image: url(./icons/cog.svg);
+}
+
+.icon-support {
+  background-image: url(./icons/help-box.svg);
+}
+
+.icon-privacy {
+  background-image: url(./icons/shield-check.svg);
+}
