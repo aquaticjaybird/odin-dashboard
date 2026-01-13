@@ -66,11 +66,15 @@ main {
   background-image: url(./icons/view-dashboard.svg);
   width: 2.5rem;
   height: 2.5rem;
+  filter: invert();
+  margin-right: 0.5rem;
 }
 
 nav [class*="icon"] {
   width: 1.33rem;
   height: 1.33rem;
+  filter: invert();
+  margin-right: 1rem;
 }
 
 .icon-home {
