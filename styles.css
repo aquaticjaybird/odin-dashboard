@@ -29,8 +29,8 @@ ol, ul {
 
 body {
   display: grid;
-  grid-template-columns: minmax(auto, 18rem) 1fr;
-  grid-template-rows: minmax(auto, 14rem) 1fr;
+  grid-template-columns: 1fr 5fr;
+  grid-template-rows: 1fr 5fr;
   height: 100vh;
 }
 
