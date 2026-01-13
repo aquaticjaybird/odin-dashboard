@@ -9,7 +9,7 @@
 html {
   box-sizing: border-box;
   font-family: 'Work Sans', sans-serif;
-  font-size: 16px;
+  font-size: clamp(15px, 1vw, 24px);
 }
 
 *, *:before, *:after {
