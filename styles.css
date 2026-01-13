@@ -112,3 +112,31 @@ nav [class*="icon"] {
 .icon-privacy {
   background-image: url(./icons/shield-check.svg);
 }
+
+.logo-container,
+nav a {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  width: fit-content;
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 500;
+  margin: 1rem 0;
+}
+
+.logo-container {
+  padding-left: 1rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+nav a {
+  padding-left: 1.5rem;
+}
+
+.nav-top {
+  margin: 2.5rem 0;
+}
