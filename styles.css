@@ -225,6 +225,7 @@ search div {
   grid-template-columns: repeat(2, auto);
   align-items: center;
   justify-content: start;
+  padding-left: 3rem;
 }
 
 .greeting img {
