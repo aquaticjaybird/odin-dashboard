@@ -249,3 +249,23 @@ search div {
 .greeting span:last-child {
   font-size: 1.25rem;
 }
+
+.header-buttons {
+  margin-right: 3rem;
+  align-self: center;
+  display: grid;
+  justify-content: right;
+  grid-auto-flow: column;
+  gap: 2rem;
+}
+
+.header-buttons button {
+  padding: 0.5rem 1.5rem;
+  background-color: var(--blue);
+  border-style: none;
+  border-radius: 2rem;
+  color: var(--white);
+  font-family: 'Work Sans', sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+}
