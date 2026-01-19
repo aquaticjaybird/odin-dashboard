@@ -192,6 +192,28 @@ search div {
   gap: 1rem;
 }
 
+.user-profile {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 1rem;
+  align-items: center;
+  justify-content: end;
+  padding-right: 3rem;
+}
+
+.icon-notification {
+  background-image: url(./icons/bell-outline.svg);
+  width: 1.33rem;
+  height: 1.33rem;
+}
+
+.user-profile img {
+  height: 2.5rem;
+  width: 2.5rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 .header-bottom {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
