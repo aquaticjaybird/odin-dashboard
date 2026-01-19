@@ -219,3 +219,32 @@ search div {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
 }
+
+.greeting {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  align-items: center;
+  justify-content: start;
+}
+
+.greeting img {
+  height: 4rem;
+  width: 4rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.greeting div {
+  display: flex;
+  flex-direction: column;
+  margin-left: 1rem;
+}
+
+.greeting span {
+  font-weight: 500;
+  font-size: 0.75rem;
+}
+
+.greeting span:last-child {
+  font-size: 1.25rem;
+}
