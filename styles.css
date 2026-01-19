@@ -199,6 +199,7 @@ search div {
   align-items: center;
   justify-content: end;
   padding-right: 3rem;
+  font-weight: 500;
 }
 
 .icon-notification {
