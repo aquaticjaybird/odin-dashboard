@@ -183,6 +183,13 @@ search input {
   background-image: url(./icons/text-search.svg);
   width: 1.33rem;
   height: 1.33rem;
+  margin: auto;
+}
+
+search div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
 }
 
 .header-bottom {
