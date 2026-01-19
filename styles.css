@@ -27,6 +27,18 @@ ol, ul {
   list-style: none;
 }
 
+.visually-hidden {
+    border: 0;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+    white-space: nowrap; /* optional: keeps text on one line */
+}
+
 body {
   display: grid;
   grid-template-columns: 1fr 5fr;
