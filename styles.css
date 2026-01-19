@@ -165,7 +165,7 @@ header {
 }
 
 search {
-  padding-left: 5%
+  padding-left: 3rem;
 }
 
 search input {
