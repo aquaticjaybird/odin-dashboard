@@ -304,3 +304,7 @@ main h2 {
 .trending {
   margin-top: 1rem;
 }
+
+article {
+  padding: 1.5rem 1rem;
+}
