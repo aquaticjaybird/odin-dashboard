@@ -311,6 +311,7 @@ article {
   padding: 1.5rem 1rem;
   display: grid;
   grid-template-rows: auto auto;
+  border-left: solid var(--orange) 0.5rem;
 }
 
 article div {
