@@ -56,6 +56,8 @@ aside {
 
 header {
   background-color: var(--white);
+  position: relative;
+  box-shadow: 0 0.5rem 1rem -1rem;
 }
 
 main {
@@ -278,6 +280,7 @@ article,
 .main-section-container {
   background-color: var(--white);
   border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem -1rem;
 }
 
 main h2 {
