@@ -308,6 +308,16 @@ main h2 {
 
 article {
   padding: 1.5rem 1rem;
+  display: grid;
+  grid-template-rows: auto auto;
+}
+
+article div {
+  justify-self: end;
+  align-self: end;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1.25rem;
 }
 
 article p {
