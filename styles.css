@@ -357,3 +357,29 @@ article [class*="btn"] {
 .btn-fork {
   background-image: url(./icons/source-fork.svg);
 }
+
+.announcements div {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.announcements h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.announcements p {
+  font-size: 0.75rem;
+  font-weight: 450;
+  color: var(--grey);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.announcements hgroup + hgroup {
+  border-top: solid 1px rgb(190, 190, 190);
+  padding-top: 1rem;
+}
