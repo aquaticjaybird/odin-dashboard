@@ -403,3 +403,12 @@ article [class*="btn"] {
   object-fit: cover;
   border-radius: 50%;
 }
+
+.trending h3 {
+  font-size: 0.8rem;
+}
+
+.trending p {
+  font-size: 0.8rem;
+  color: var(--grey);
+}
